@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1030,
+  "structure": "umbrella",
+  "slug": "solicitorsaustralia-152",
+  "project": "law-firms-australia-b636c7f88d054f78fdb8c26514c287a7b7a000ad",
+  "parent_t1_ref": "solicitorsaustralia-011",
+  "node_role": "buffer",
+  "money_target": "solicitorsaustralia.com.au",
+  "primary_kw": "law firms australia",
+  "intended_url": "https://aumedia.neocities.org/law-firms-australia-b636c7f88d054f78fdb8c26514c287a7b7a000ad/",
+  "tier": "T2",
+  "writeback_nonce": "1ba25c0b9f3504a5",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/law-firms-australia/",
+      "anchor": "Law Firms Australia: For Comparing Legal Help",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
